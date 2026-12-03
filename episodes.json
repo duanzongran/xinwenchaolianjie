@@ -416,5 +416,27 @@
   "quality": "low",
   "start": "2026-12-01T21:00:00+08:00",
   "start_ts": 1796130000000
+ },
+ {
+  "date": "2026-12-02",
+  "id": "980554892",
+  "title": "2026-12-02 新闻超链接",
+  "url": "https://ytrecordbroadcast.radio.cn/echo/2/2963630829427632333.m4a?e=0&ps=1&r=3",
+  "type": "audio/mp4",
+  "size": 22517526,
+  "quality": "low",
+  "start": "2026-12-02T21:00:00+08:00",
+  "start_ts": 1796216400000
+ },
+ {
+  "date": "2026-12-03",
+  "id": "980554913",
+  "title": "2026-12-03 新闻超链接",
+  "url": "https://ytrecordbroadcast.radio.cn/echo/2/2963630829427634049.m4a?e=0&ps=1&r=3",
+  "type": "audio/mp4",
+  "size": 22657671,
+  "quality": "low",
+  "start": "2026-12-03T21:00:00+08:00",
+  "start_ts": 1796302800000
  }
 ]
