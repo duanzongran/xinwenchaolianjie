@@ -460,5 +460,16 @@
   "quality": "low",
   "start": "2026-12-05T21:00:00+08:00",
   "start_ts": 1796475600000
+ },
+ {
+  "date": "2026-12-06",
+  "id": "980554976",
+  "title": "2026-12-06 新闻超链接",
+  "url": "https://ytrecordbroadcast.radio.cn/echo/2/2963630829427639214.m4a?e=0&ps=1&r=3",
+  "type": "audio/mp4",
+  "size": 22670038,
+  "quality": "low",
+  "start": "2026-12-06T21:00:00+08:00",
+  "start_ts": 1796562000000
  }
 ]
