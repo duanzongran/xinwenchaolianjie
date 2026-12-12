@@ -6,8 +6,16 @@
 <description>中央广播电视总台中国之声《新闻超链接》，每天 21:00-22:00 播出。音频来自云听，仅存链接不存文件。</description>
 <language>zh-cn</language>
 <itunes:author>中国之声</itunes:author>
-<lastBuildDate>Thu, 10 Dec 2026 21:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:00:00 +0800</lastBuildDate>
 <atom:link href="https://duanzongran.github.io/xinwenchaolianjie/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>2026-12-11 新闻超链接</title>
+<description>2026-12-11 新闻超链接，中国之声《新闻超链接》当期完整录音。</description>
+<enclosure url="https://ytmedia.radio.cn/file/202612/11/23/56895218447881b52b044928b0ca4dade2af2762l.mp3" type="audio/mpeg" length="21617036"/>
+<guid isPermaLink="false">xwclj-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 21:00:00 +0800</pubDate>
+<itunes:duration>01:00:00</itunes:duration>
+</item>
 <item>
 <title>2026-12-10 新闻超链接</title>
 <description>2026-12-10 新闻超链接，中国之声《新闻超链接》当期完整录音。</description>
